@@ -42,7 +42,7 @@ inputs:
   version:
     description: The version of the raqibo npm package to run.
     required: false
-    default: "0.2.0"
+    default: "0.2.3"
 
 outputs:
   result:

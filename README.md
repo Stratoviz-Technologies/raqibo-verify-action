@@ -38,7 +38,7 @@ jobs:
 | `min-days` | `14` and `30` | Fewest days left for the certificate and the domain. |
 | `max-age` | none | Do not accept an answer older than this many seconds. |
 | `unchecked` | `fail` | `warn` lets the job go on when a check could not be run. |
-| `version` | `0.2.0` | The version of the [`raqibo`](https://www.npmjs.com/package/raqibo) package to run. |
+| `version` | `0.2.3` | The version of the [`raqibo`](https://www.npmjs.com/package/raqibo) package to run. |
 
 The output `result` is `pass`, `fail` or `unchecked`.
 
