@@ -45,8 +45,9 @@ The output `result` is `pass`, `fail` or `unchecked`.
 ## Three things worth knowing
 
 - **A check that could not run is not a pass.** A rate limit or an unreachable API ends the step
-  with exit code 2 and the word UNKNOWN, never with a green tick. Set `unchecked: warn` if a
-  deploy should not wait on that.
+  with exit code 2 and the word UNKNOWN, never with a green tick. So does a site whose own
+  protection turns the checker away (HTTP 401, 403 or 429, shown as REFUSED): it may be up for
+  everybody else. Set `unchecked: warn` if a deploy should not wait on either.
 - **Answers are kept for up to ten minutes** (30 seconds for `answers`). If the same site was
   checked just before the deploy, a check may be given that earlier answer; the output says how
   old each one is. `max-age: 60` refuses anything older and reports it as not checked.

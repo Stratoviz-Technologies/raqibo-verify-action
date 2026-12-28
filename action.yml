@@ -115,6 +115,7 @@ runs:
             if [ "$RAQIBO_UNCHECKED" = "warn" ]; then
               echo "::warning::Raqibo could not run every check; see the step's output."
             else
+              echo "::error::Raqibo could not run every check, or the site refused it. Set 'unchecked: warn' to let the job go on."
               exit "$code"
             fi
             ;;
